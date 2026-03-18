@@ -1,0 +1,12 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+
+data = pd.read_csv("your_dataset.csv")
+
+gender_count = data['Gender'].value_counts()
+
+gender_count.plot(kind='bar')
+plt.title("Gender Distribution")
+plt.xlabel("Gender")
+plt.ylabel("Count")
+plt.show()
